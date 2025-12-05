@@ -1,6 +1,5 @@
 package com.example.testing.task7.cleanArchitecture.domain.interactor
 
-import android.annotation.SuppressLint
 import android.os.Build
 import androidx.annotation.RequiresApi
 import com.example.testing.task7.cleanArchitecture.domain.repository.KeepNoteRepository
