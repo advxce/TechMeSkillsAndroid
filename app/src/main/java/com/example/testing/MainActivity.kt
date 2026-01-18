@@ -2,6 +2,7 @@ package com.example.testing
 
 
 import android.content.Intent
+import android.graphics.Color
 import android.os.Bundle
 import android.util.Log
 
@@ -29,10 +30,12 @@ import kotlin.random.Random
 class MainActivity : AppCompatActivity() {
 
     var binding: ActivityMainBinding? = null
+    private var progressCount = 0f
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+
 
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding?.root)
@@ -92,6 +95,12 @@ class MainActivity : AppCompatActivity() {
                 }
 
             }
+            bId.customView.setOnClickListener {
+                bId.customView.progress = progressCount
+                progressCount += 35.9f
+            }
+
+
         }
 
 
